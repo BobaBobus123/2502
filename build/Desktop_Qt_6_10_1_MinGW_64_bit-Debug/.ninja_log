@@ -1,0 +1,9 @@
+# ninja log v6
+32	1375	7937561532383598	TypingTrainer_autogen/timestamp	9e129a2fc7ac4f
+32	1375	7937561532383598	TypingTrainer_autogen/mocs_compilation.cpp	9e129a2fc7ac4f
+32	1375	7937561532383598	C:/Users/user/Documents/untitled2/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/TypingTrainer_autogen/timestamp	9e129a2fc7ac4f
+32	1375	7937561532383598	C:/Users/user/Documents/untitled2/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/TypingTrainer_autogen/mocs_compilation.cpp	9e129a2fc7ac4f
+1386	6132	7937561533467354	CMakeFiles/TypingTrainer.dir/TypingTrainer_autogen/mocs_compilation.cpp.obj	3495048ca006a374
+1388	6140	7937561533497368	CMakeFiles/TypingTrainer.dir/main.cpp.obj	a61d24b5112ee788
+1391	7536	7937561533518618	CMakeFiles/TypingTrainer.dir/mainwindow.cpp.obj	2ee6d7887ed246ad
+7537	8024	7937561594975966	TypingTrainer.exe	7b2b299240e4fefb
